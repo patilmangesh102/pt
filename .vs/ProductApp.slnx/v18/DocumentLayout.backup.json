@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|d:\\05-may-2026 asp.netcore-project\\productapp\\productapp\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|d:\\05-may-2026 asp.netcore-project\\productapp\\productapp\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|d:\\05-may-2026 asp.netcore-project\\productapp\\productapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|d:\\05-may-2026 asp.netcore-project\\productapp\\productapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|d:\\05-may-2026 asp.netcore-project\\productapp\\productapp\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|d:\\05-may-2026 asp.netcore-project\\productapp\\productapp\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|d:\\05-may-2026 asp.netcore-project\\productapp\\productapp\\models\\productdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\models\\productdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|d:\\05-may-2026 asp.netcore-project\\productapp\\productapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|d:\\05-may-2026 asp.netcore-project\\productapp\\productapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|d:\\05-may-2026 asp.netcore-project\\productapp\\productapp\\migrations\\20260704083821_intial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9E8FABC-3B00-ED36-3E5C-0DCE95A79D03}|ProductApp\\ProductApp.csproj|solutionrelative:productapp\\migrations\\20260704083821_intial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 25,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ProductApp\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "ProductApp\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-04T11:57:05.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProductApp\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "ProductApp\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-04T11:20:32.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Views\\Product\\Add.cshtml",
+              "RelativeDocumentMoniker": "ProductApp\\Views\\Product\\Add.cshtml",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Views\\Product\\Add.cshtml",
+              "RelativeToolTip": "ProductApp\\Views\\Product\\Add.cshtml",
+              "ViewState": "AgIAABAAAAAAMzMzMzMLwA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-04T10:21:57.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProductApp\\Views\\Product\\Index.cshtml",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "ProductApp\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwEUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-04T09:44:47.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ProductApp\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ProductApp\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAACUAAABAmZmZmZkjwDIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T08:47:36.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260704083821_intial.cs",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Migrations\\20260704083821_intial.cs",
+              "RelativeDocumentMoniker": "ProductApp\\Migrations\\20260704083821_intial.cs",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Migrations\\20260704083821_intial.cs",
+              "RelativeToolTip": "ProductApp\\Migrations\\20260704083821_intial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T08:38:21.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductDBContext.cs",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Models\\ProductDBContext.cs",
+              "RelativeDocumentMoniker": "ProductApp\\Models\\ProductDBContext.cs",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Models\\ProductDBContext.cs",
+              "RelativeToolTip": "ProductApp\\Models\\ProductDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T07:10:05.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ProductApp\\Models\\Product.cs",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Models\\Product.cs",
+              "RelativeToolTip": "ProductApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T07:07:38.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Program.cs",
+              "RelativeDocumentMoniker": "ProductApp\\Program.cs",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\Program.cs",
+              "RelativeToolTip": "ProductApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T07:04:36.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductApp\\appsettings.json",
+              "ToolTip": "D:\\05-MAY-2026 ASP.NETCORE-PROJECT\\ProductApp\\ProductApp\\appsettings.json",
+              "RelativeToolTip": "ProductApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-02T06:57:11.273Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
